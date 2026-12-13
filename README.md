@@ -3,6 +3,7 @@
 An analytics pipeline and Flask dashboard for social media activity: it scores the **sentiment** of posts, aggregates **engagement** by content category, ranks **hashtags**, profiles **influencers**, and predicts post engagement with a regression model — on a dataset of 10,000 posts from about 4,300 influencers.
 
 <!-- live:start -->
+[![CI](https://github.com/SumitDendage/Social-Media-Monitoring-and-Analytics-/actions/workflows/ci.yml/badge.svg)](https://github.com/SumitDendage/Social-Media-Monitoring-and-Analytics-/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Website:** pre-built in [`docs/`](docs/) and ready to publish, see [Deployment](#deployment).
