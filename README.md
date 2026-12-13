@@ -2,6 +2,14 @@
 
 An analytics pipeline and Flask dashboard for social media activity: it scores the **sentiment** of posts, aggregates **engagement** by content category, ranks **hashtags**, profiles **influencers**, and predicts post engagement with a regression model — on a dataset of 10,000 posts from about 4,300 influencers.
 
+<!-- live:start -->
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**Website:** pre-built in [`docs/`](docs/) and ready to publish, see [Deployment](#deployment).
+
+![Screenshot of the website](docs/screenshot.jpg)
+<!-- live:end -->
+
 ![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-analysis-150458?logo=pandas&logoColor=white)
 ![TextBlob](https://img.shields.io/badge/TextBlob-sentiment-4B8BBE)
@@ -73,6 +81,13 @@ The prediction and hashtag pages work straight away from the committed `output/`
 ## Possible extensions
 
 Topic modelling (LDA/BERTopic) on post text, transformer-based sentiment, and streaming ingestion (Kafka/Spark) would take this from a batch notebook to a live monitoring system.
+
+## Deployment
+
+The website is pre-built as static files in [`docs/`](docs/), so it needs no build step:
+
+- **GitHub Pages:** *Settings → Pages → Deploy from a branch → `main` / `/docs`*. It is then served at https://sumitdendage.github.io/Social-Media-Monitoring-and-Analytics-/
+- **Netlify or any static host:** import the repository; `netlify.toml` already points at `docs/`.
 
 ## Author
 
